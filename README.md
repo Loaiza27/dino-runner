@@ -1,16 +1,22 @@
-# React + Vite
+# 🦖 DinoRunner
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Juego arcade estilo *runner* sin conexión construido con **React**, **Vite**, **Tailwind CSS** y **HTML5 Canvas**.
 
-Currently, two official plugins are available:
+## Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Física y controles fluidos:** salto, caída rápida y agacharse para esquivar obstáculos terrestres y aéreos.
+- **Dificultad progresiva:** la velocidad y el ritmo de aparición de obstáculos aumentan conforme sube tu puntaje.
+- **Ciclo día / noche:** cambia automáticamente cada **500 puntos** con sol/luna, estrellas y nubes con efecto *parallax*.
+- **Efectos de sonido retro:** generados con **Web Audio API** (sin archivos externos) y con botón para silenciar/activar (`Mute / SFX`).
+- **Récord persistente:** guarda tu mejor puntuación (`HI`) en `localStorage`.
 
-## React Compiler
+## Controles
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Saltar / Iniciar / Reintentar:** `Espacio`, `Flecha Arriba (↑)`, `W` o clic en el lienzo.
+- **Agacharse / Caer más rápido:** `Flecha Abajo (↓)` o `S`.
 
-## Expanding the ESLint configuration
+## Ejecución en local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
